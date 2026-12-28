@@ -122,15 +122,3 @@ This add-on **extracts the original URL** from Proofpoint's sandbox and redirect
 
 </details>
 <!-- links:end -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="res/hr-dark.svg">
-  <img alt="" src="res/hr-light.svg" width="900" height="1">
-</picture>
-
-<a href="">
-  <img height=200 align="center" src="https://project-zucul.vercel.app/api?username=filcuk&theme=github_dark&hide_title=true&hide=stars&show_icons=true&hide_border=true&count_private=true" />
-</a>
-<a href="">
-  <img height=200 align="center" src="https://project-zucul.vercel.app/api/top-langs?username=filcuk&theme=github_dark&hide_border=true&layout=compact&hide_title=true&langs_count=6&count_private=true&card_width=320" />
-</a>
