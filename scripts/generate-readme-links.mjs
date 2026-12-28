@@ -18,11 +18,12 @@ const TYPE_BADGE = {
   tui: { label: "TUI", color: "teal" },
   package: { label: "pkg", color: "red" },
   store: { label: "store", color: "purple" },
-  repository: { label: "repo", color: "slategray" },
+  repository: { label: "repo", color: "green" },
   reserved1: { label: "tbc", color: "deeppink" },
   reserved2: { label: "tbc", color: "crimson" },
   reserved3: { label: "tbc", color: "blueviolet" },
   reserved4: { label: "tbc", color: "orange" },
+  reserved5: { label: "tbc", color: "slategray" },
 };
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
