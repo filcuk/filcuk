@@ -6,7 +6,7 @@
 
 No more _tedious manual renaming_. Stop your queries from looking like a _shaggy carpet_.<br>
 You are **a few clicks away** from transforming the _messy default query steps_ into **compliant, contextual labels** with _zero effort_.<br>
-![screenshot](https://raw.githubusercontent.com/filcuk/pqm-stepper/refs/heads/main/res/screenshot1.png)
+![screenshot](https://raw.githubusercontent.com/filcuk/pqm-stepper/refs/heads/main/res/screenshot1.webp)
 
 </details>
 <details>
@@ -14,7 +14,7 @@ You are **a few clicks away** from transforming the _messy default query steps_ 
 
 _There may be a day when I write an `M` function wrapper without needing a reference, but that day is not today..._<br>
 ...nor tomorrow, or the day after, thanks to this tool.<br>
-![screenshot](https://raw.githubusercontent.com/filcuk/pqm-function-creator/refs/heads/main/res/readme/screenshot1.png)
+![screenshot](https://raw.githubusercontent.com/filcuk/pqm-function-creator/refs/heads/main/res/screenshot1.webp)
 
 </details>
 <details>
@@ -22,13 +22,15 @@ _There may be a day when I write an `M` function wrapper without needing a refer
 
 I don't know many things worse than _writing tables in text_.<br>
 If you're looking to **create or modify `DAX` or `M` tables using a tabular interface**, look no further.<br>
-As a bonus, we include tools for alignment and minification, _just for you_.
+As a bonus, we include tools for alignment and minification, _just for you_.<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/pbi-tabulator/refs/heads/main/res/screenshot1.webp)
 
 </details>
 <details>
 <summary><a href="https://filcuk.github.io/pbi-embedder/" title="Embed data in Power BI"><img src="https://img.shields.io/badge/SWA-blue" alt="SWA" align="absmiddle"></a> <a href="https://filcuk.github.io/pbi-embedder/" title="Embed data in Power BI"><img src="https://filcuk.github.io/pbi-embedder/app/res/app.svg" alt="Power BI Embedder" width="20" height="20" align="absmiddle"></a> <a href="https://filcuk.github.io/pbi-embedder/" title="Embed data in Power BI"><strong>Power BI Embedder</strong></a> · Embed data in Power BI · <a href="https://github.com/filcuk/pbi-embedder" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-Alternative methods for **loading static data**, **bypassing limits** of the built-in Power Query editor, with optional compression.
+Alternative methods for **loading static data**, **bypassing limits** of the built-in Power Query editor, with optional compression.<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/pbi-embedder/refs/heads/main/res/screenshot1.webp)
 
 </details>
 <details>
@@ -53,27 +55,35 @@ Colour-focused **theme management for Power BI**.<br>
 
 </details>
 <details>
+<summary><a href="https://github.com/filcuk/textile/releases" title="Local emulator of the Fabric and Power BI REST APIs"><img src="https://img.shields.io/badge/CLI-teal" alt="CLI" align="absmiddle"></a> <a href="https://github.com/filcuk/textile/releases" title="Local emulator of the Fabric and Power BI REST APIs"><strong>textile</strong></a> · Local emulator of the Fabric and Power BI REST APIs · <a href="https://github.com/filcuk/textile" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
+
+Develop and test tools **without a real tenant**. A _local, stateful_ emulator of the **Microsoft Fabric** and **Power BI** REST APIs, with _simulated failures_. Works with any tool that speaks HTTP.
+
+</details>
+<details>
 <summary><a href="https://github.com/filcuk/pbi-git-toolkit/releases" title="Clarity for Power BI project files on git"><img src="https://img.shields.io/badge/TUI-teal" alt="TUI" align="absmiddle"></a> <a href="https://github.com/filcuk/pbi-git-toolkit/releases" title="Clarity for Power BI project files on git"><strong>PBIgTk</strong></a> · Clarity for Power BI project files on git · <a href="https://github.com/filcuk/pbi-git-toolkit" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-🤔 nothing here yet...
+Committing `PBIP` changes shouldn't mean _guessing what `a1b2c3d4e5` is_.<br>
+A **keyboard-driven terminal UI** that resolves opaque page and visual IDs in pending git changes to **human-readable names** before you commit. _Portable `.exe`, no install needed._<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/pbi-git-toolkit/refs/heads/main/res/scr1.png)
 
 </details>
 <details>
-<summary><a href="https://github.com/filcuk/power-query" title="Collection of M functions"><img src="https://img.shields.io/badge/repo-slategray" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/power-query" title="Collection of M functions"><strong>Power Query</strong></a> · Collection of M functions</summary>
+<summary><a href="https://github.com/filcuk/power-query" title="Collection of M functions"><img src="https://img.shields.io/badge/repo-green" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/power-query" title="Collection of M functions"><strong>Power Query</strong></a> · Collection of M functions</summary>
 
-🤔 nothing here yet...
-
-</details>
-<details>
-<summary><a href="https://github.com/filcuk/dax" title="Collection of DAX functions"><img src="https://img.shields.io/badge/repo-slategray" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/dax" title="Collection of DAX functions"><strong>DAX</strong></a> · Collection of DAX functions</summary>
-
-🤔 nothing here yet...
+A growing library of **reusable `M` functions**, organised by area: _conversion, date & time, flow, SharePoint, sources, tables and transforms_.
 
 </details>
 <details>
-<summary><a href="https://github.com/filcuk/ssas-best-practice-rules" title="Customised Best Practice Analyser rules"><img src="https://img.shields.io/badge/repo-slategray" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/ssas-best-practice-rules" title="Customised Best Practice Analyser rules"><strong>BPA Rules</strong></a> · Customised Best Practice Analyser rules</summary>
+<summary><a href="https://github.com/filcuk/dax" title="Collection of DAX functions"><img src="https://img.shields.io/badge/repo-green" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/dax" title="Collection of DAX functions"><strong>DAX</strong></a> · Collection of DAX functions</summary>
 
-🤔 nothing here yet...
+A small collection of **reusable DAX snippets**: _colour mixing, unit conversion, natural-language dates, mailto and Teams links_, and more.
+
+</details>
+<details>
+<summary><a href="https://github.com/filcuk/ssas-best-practice-rules" title="Customised Best Practice Analyser rules"><img src="https://img.shields.io/badge/repo-green" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/ssas-best-practice-rules" title="Customised Best Practice Analyser rules"><strong>BPA Rules</strong></a> · Customised Best Practice Analyser rules</summary>
+
+A **customised set of Best Practice Analyzer rules** for Tabular Editor, based on Microsoft's, with _adjusted formatting and naming checks_.
 
 </details>
 
@@ -82,25 +92,53 @@ Colour-focused **theme management for Power BI**.<br>
 <details>
 <summary><a href="https://filcuk.github.io/cpp-image-converter/" title="Convert between image array and svg"><img src="https://img.shields.io/badge/SWA-blue" alt="SWA" align="absmiddle"></a> <a href="https://filcuk.github.io/cpp-image-converter/" title="Convert between image array and svg"><img src="https://filcuk.github.io/cpp-image-converter/app/res/app.svg" alt="C++ Image Converter" width="20" height="20" align="absmiddle"></a> <a href="https://filcuk.github.io/cpp-image-converter/" title="Convert between image array and svg"><strong>C++ Image Converter</strong></a> · Convert between image array and svg · <a href="https://github.com/filcuk/cpp-image-converter" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-🤔 nothing here yet...
+Convert **between C/C++ image arrays and SVG**, or between array formats, _entirely in the browser_.<br>
+Supports **true colour, RGB565, grayscale, 1-bit and indexed palettes**, multi-frame animation and resizing. Same-colour pixels are merged into rectangles for _easier editing_.<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/cpp-image-converter/refs/heads/main/res/readme/screenshot-1.jpg)
 
 </details>
 <details>
 <summary><a href="https://filcuk.github.io/colour-tools/" title="Various tools for working with colours"><img src="https://img.shields.io/badge/SWA-blue" alt="SWA" align="absmiddle"></a> <a href="https://filcuk.github.io/colour-tools/" title="Various tools for working with colours"><img src="https://filcuk.github.io/colour-tools/app/res/app.svg" alt="Colour Tools" width="20" height="20" align="absmiddle"></a> <a href="https://filcuk.github.io/colour-tools/" title="Various tools for working with colours"><strong>Colour Tools</strong></a> · Various tools for working with colours · <a href="https://github.com/filcuk/colour-tools" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-🤔 nothing here yet...
+Small tools for working with colours.<br>
+**Opacity match** calculates the _target colour or layer opacity_ needed to **match a solid colour** on a given background.<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/colour-tools/refs/heads/main/res/screenshot1.webp)
+
+</details>
+<details>
+<summary><a href="https://github.com/filcuk/grocry" title="Self-hosted shopping list that doesn&#39;t suck"><img src="https://img.shields.io/badge/repo-green" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/grocry" title="Self-hosted shopping list that doesn&#39;t suck"><img src="https://raw.githubusercontent.com/filcuk/grocry/refs/heads/main/apps/web/static/icons/logo.svg" alt="Grocry" width="20" height="20" align="absmiddle"></a> <a href="https://github.com/filcuk/grocry" title="Self-hosted shopping list that doesn&#39;t suck"><strong>Grocry</strong></a> · Self-hosted shopping list that doesn't suck</summary>
+
+Finally, a **mobile shopping list** that _doesn't suck_.<br>
+**Offline first**, with **live editing** for everyone sharing the list. _Keyboardless_: add items by tapping through categories. Install it to your home screen; it ships as a _single Docker container_.<br>
+![demo](https://raw.githubusercontent.com/filcuk/grocry/refs/heads/main/docs/demo.avif)
+
+</details>
+<details>
+<summary><a href="https://filcuk.github.io/birdie/" title="Natural soundscape for indoor cats"><img src="https://img.shields.io/badge/PWA-royalblue" alt="PWA" align="absmiddle"></a> <a href="https://filcuk.github.io/birdie/" title="Natural soundscape for indoor cats"><img src="https://filcuk.github.io/birdie/icon.svg" alt="Birdie" width="20" height="20" align="absmiddle"></a> <a href="https://filcuk.github.io/birdie/" title="Natural soundscape for indoor cats"><strong>Birdie</strong></a> · Natural soundscape for indoor cats · <a href="https://github.com/filcuk/birdie" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
+
+Bring the outdoors in with **a natural, non-repeating soundscape** for _indoor cats_: wind, trees, water, rain, birdsong, frogs and a campfire.<br>
+Recorded clips and synthesised sounds are **composed on the fly** to _avoid repetition_ while staying realistic. **Works offline** once loaded, on desktop and mobile.<br>
+![demo](https://raw.githubusercontent.com/filcuk/birdie/refs/heads/main/design/demo.avif)
+
+</details>
+<details>
+<summary><a href="https://github.com/filcuk/cracker/releases" title="Claude plan usage widget and tray app"><img src="https://img.shields.io/badge/app-slategray" alt="app" align="absmiddle"></a> <a href="https://github.com/filcuk/cracker/releases" title="Claude plan usage widget and tray app"><img src="https://raw.githubusercontent.com/filcuk/cracker/refs/heads/main/assets/icon.svg" alt="Cracker" width="20" height="20" align="absmiddle"></a> <a href="https://github.com/filcuk/cracker/releases" title="Claude plan usage widget and tray app"><strong>Cracker</strong></a> · Claude plan usage widget and tray app · <a href="https://github.com/filcuk/cracker" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
+
+A small desktop widget showing **Claude plan usage** for _one or more accounts_: the current **session** and **weekly** limits with reset times, plus running Claude Code sessions.<br>
+![screenshot](https://raw.githubusercontent.com/filcuk/cracker/refs/heads/main/assets/screenshot.png)
 
 </details>
 <details>
 <summary><a href="https://www.npmjs.com/package/@filcuk/planka-mcp" title="MCP server for Planka Kanban"><img src="https://img.shields.io/badge/pkg-red" alt="pkg" align="absmiddle"></a> <a href="https://www.npmjs.com/package/@filcuk/planka-mcp" title="MCP server for Planka Kanban"><strong>Planka MCP</strong></a> · MCP server for Planka Kanban · <a href="https://github.com/filcuk/planka-mcp" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-🤔 nothing here yet...
+The **most complete MCP server** for PLANKA kanban boards, _optimised for agent workflows_.<br>
+**59 tools** covering cards, tasks, labels, comments, notifications, attachments, custom fields and more. **Safe by default**: risky tools are off and _deletes are blocked server-side_.
 
 </details>
 <details>
 <summary><a href="https://www.npmjs.com/package/n8n-nodes-planka-kanban" title="n8n automation node for Planka Kanban"><img src="https://img.shields.io/badge/pkg-red" alt="pkg" align="absmiddle"></a> <a href="https://www.npmjs.com/package/n8n-nodes-planka-kanban" title="n8n automation node for Planka Kanban"><strong>Planka n8n Node</strong></a> · n8n automation node for Planka Kanban · <a href="https://github.com/filcuk/n8n-nodes-planka-kanban" title="Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/f0f6fc"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="16" height="16" align="absmiddle"></picture></a></summary>
 
-🤔 nothing here yet...
+An n8n community node exposing the **full Planka v2 REST API**: _100 endpoints_ for projects, boards, cards, custom fields, attachments, notifications, users and webhooks.
 
 </details>
 <details>
@@ -116,9 +154,10 @@ This add-on **extracts the original URL** from Proofpoint's sandbox and redirect
 
 </details>
 <details>
-<summary><a href="https://github.com/filcuk/inky-gallery" title="A custom photo gallery for Pimoroni Inky Frame eInk displays"><img src="https://img.shields.io/badge/repo-slategray" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/inky-gallery" title="A custom photo gallery for Pimoroni Inky Frame eInk displays"><strong>Inky Gallery</strong></a> · A custom photo gallery for Pimoroni Inky Frame eInk displays</summary>
+<summary><a href="https://github.com/filcuk/inky-gallery" title="A custom photo gallery for Pimoroni Inky Frame eInk displays"><img src="https://img.shields.io/badge/repo-green" alt="repo" align="absmiddle"></a> <a href="https://github.com/filcuk/inky-gallery" title="A custom photo gallery for Pimoroni Inky Frame eInk displays"><strong>Inky Gallery</strong></a> · A custom photo gallery for Pimoroni Inky Frame eInk displays</summary>
 
-🤔 nothing here yet...
+A **photo slideshow** for the Pimoroni Inky Frame 7.3 on _Raspberry Pi Pico W_.<br>
+Runs **offline**, or **online** polling a remote for new images. A _randomised playlist_ persists across restarts.
 
 </details>
 <!-- links:end -->
