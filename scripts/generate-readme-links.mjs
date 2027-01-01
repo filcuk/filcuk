@@ -17,12 +17,12 @@ const TYPE_BADGE = {
   cli: { label: "CLI", color: "teal" },
   tui: { label: "TUI", color: "teal" },
   package: { label: "pkg", color: "red" },
+  container: { label: "OCI", color: "blueviolet" },
+  app: { label: "app", color: "orange" },
+  website: { label: "web", color: "deeppink" },
   store: { label: "store", color: "purple" },
   repository: { label: "repo", color: "green" },
-  reserved1: { label: "tbc", color: "deeppink" },
   reserved2: { label: "tbc", color: "crimson" },
-  reserved3: { label: "tbc", color: "blueviolet" },
-  reserved4: { label: "tbc", color: "orange" },
   reserved5: { label: "tbc", color: "slategray" },
 };
 
